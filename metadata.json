@@ -1,0 +1,6 @@
+{
+  "name": "Smart Real Calculator",
+  "description": "Precision offline scientific and standard calculator with live results, dark/light themes, and timestamped calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
